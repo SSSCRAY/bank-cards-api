@@ -1,0 +1,13 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changeset/01-create-roles-table.yaml
+  - include:
+      file: db/changelog/changeset/02-create-users-table.yaml
+  - include:
+      file: db/changelog/changeset/03-create-user-roles-table.yaml
+  - include:
+      file: db/changelog/changeset/04-create-cards-table.yaml
+  - include:
+      file: db/changelog/changeset/05-create-transactions-table.yaml
+  - include:
+      file: db/changelog/changeset/06-create-start-table.yaml

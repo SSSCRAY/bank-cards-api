@@ -1,0 +1,15 @@
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\repository\RoleRepository.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\security\JwtUtils.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\dto\JwtResponseDTO.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\repository\UserRepository.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\service\AuthService.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\BankCardsApplication.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\config\SecurityConfig.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\controller\HelloController.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\service\CustomUserDetailsService.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\dto\LoginRequestDTO.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\entity\UserEntity.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\entity\RoleEntity.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\security\JwtAuthFilter.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\controller\AuthController.java
+C:\Users\Artem\Desktop\Bank_REST-main\src\main\java\com\example\bankcards\dto\RegisterRequestDTO.java
