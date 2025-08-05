@@ -55,13 +55,17 @@ class CardServiceTest {
     @Test
     void testCardEncryption() {
         CardsEntity card = new CardsEntity();
-        card.getCardNumber("1234567890123456");
+        card.setCardNumber("1234567890123456"); // Используем SETTER, а не getter
         card.setBalance(BigDecimal.valueOf(1000));
+
 
         CardsEntity saved = cardRepository.save(card);
 
         assertNotNull(saved.getId());
         assertNotNull(saved.getCardNumber());
-        assertNotEquals("1234567890123456", saved.getEncryptedNumber()); // в БД хранится зашифрованный номер
+
+        assertNotEquals("1234567890123456", saved.getEncryptedCardNumber());
+
+        assertEquals("**** **** **** 3456", saved.getMaskedNumber());
     }
 }
